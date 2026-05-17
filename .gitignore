@@ -1,0 +1,13 @@
+data/raw/
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.pyo
+.playwright/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
